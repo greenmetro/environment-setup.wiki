@@ -4,6 +4,7 @@ https://www.youtube.com/watch?v=5eSaJGSGLs0
 https://brew.sh/index_ja
 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
 After install setup the path
 
 
